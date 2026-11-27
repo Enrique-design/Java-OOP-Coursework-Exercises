@@ -1,0 +1,15 @@
+# Java build output
+*.class
+out/
+build/
+target/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+
+# Operating system files
+.DS_Store
+Thumbs.db
